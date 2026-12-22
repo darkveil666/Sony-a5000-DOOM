@@ -1,6 +1,6 @@
 # Sony a5000 DOOM (DoomCam Port)
 
-A port of classic **DOOM** (`doomgeneric`) adapted specifically for the **Sony α5000 (ILCE-5000)** camera, based on [EfelerGibi/A6000-DOOM](https://github.com).
+A port of classic **DOOM** (`doomgeneric`) adapted specifically for the **Sony α5000 (ILCE-5000)** camera, based on [EfelerGibi/A6000-DOOM](https://github.com/EfelerGibi/A6000-DOOM).
 
 ## What was changed for Sony a5000
 
@@ -24,12 +24,12 @@ Because the Sony a5000 lacks the top mode dial and extra physical buttons (`AEL`
 
 ## Installation
 
-1. Install **OpenMemories: Tweak** (or any PMCA app installer) on your Sony a5000 using [Sony-PMCA-RE](https://github.com).
-2. Download **`DoomCam_a5000.apk`** from this repository and install it via USB (`pmca-gui`) or over Wi-Fi (`adb install DoomCam_a5000.apk`).
+1. Install **OpenMemories: Tweak** (or any PMCA app installer) on your Sony a5000 using [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE).
+2. Download **`DoomCam_a5000.apk`** from the [Releases](https://github.com/darkveil666/Sony-a5000-DOOM/releases) page and install it via USB (`pmca-gui`) or over Wi-Fi (`adb install DoomCam_a5000.apk`).
 3. Copy a valid **`doom1.wad`** (classic shareware ~4.2 MB or `freedoom1.wad` renamed to `doom1.wad`) to the **root of your SD card**.
 4. Open `MENU` → `Application` → `Application List` → **DoomCam** on your camera.
 
-> **Note:** Audio is not supported due to Sony PMCA / Android 2.3 hardware limitations. Remember to turn off Wi-Fi in *OpenMemories: Tweak* before powering off the camera.
+> **Note:** Audio is not supported due to Sony PMCA / Android 2.3 hardware limitations. Always exit the game using the **`MENU`** button (otherwise the background process stays frozen and requires removing the battery for 5 seconds before the next launch), and turn off Wi-Fi in *OpenMemories: Tweak* before powering off the camera.
 
 ## Building from Source
 
@@ -41,6 +41,6 @@ JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./build.sh
 
 ## Credits
 
-- Original Sony camera port by [EfelerGibi/A6000-DOOM](https://github.com)
-- [doomgeneric](https://github.com) by ozkl
-- [Sony-PMCA-RE](https://github.com) by ma1co
+- Original Sony camera port by [EfelerGibi/A6000-DOOM](https://github.com/EfelerGibi/A6000-DOOM)
+- [doomgeneric](https://github.com/ozkl/doomgeneric) by ozkl
+- [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE) by ma1co
