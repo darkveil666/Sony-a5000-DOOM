@@ -1,3 +1,10 @@
+
+
+https://github.com/user-attachments/assets/26f09a22-4511-4ef5-b703-3c15ee5fb1e3
+
+<img width="1920" height="2560" alt="photo_2026-12-22_17-14-51" src="https://github.com/user-attachments/assets/6b321a4d-a567-429c-a19a-86dbaeb0bf93" />
+
+
 # Sony a5000 DOOM (DoomCam Port)
 
 A port of classic **DOOM** (`doomgeneric`) adapted specifically for the **Sony α5000 (ILCE-5000)** camera, based on [EfelerGibi/A6000-DOOM](https://github.com/EfelerGibi/A6000-DOOM).
